@@ -1,4 +1,4 @@
-FROM golang:1.26 AS tools
+FROM golang:1.27 AS tools
 
 RUN --mount=type=cache,target=/go/pkg/mod \
     --mount=type=cache,target=/root/.cache/go-build \
